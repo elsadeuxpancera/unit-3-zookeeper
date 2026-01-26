@@ -55,7 +55,7 @@ public class Animal {
 
     // Create the toString() method which returns friendly description of the animal
     public String toString() {
-      return "Animal is a " + animalType + " and I say " + Speak();
+      return "Animal is a " + animalType + " and it says " + Speak();
     }
     
     // Create a static method called "randomAnimalType" that returns a random
